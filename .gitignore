@@ -1,0 +1,20 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+.cache/
+.matplotlib/
+
+# Generated report artifacts and local deliverables
+*.docx
+*.pdf
+charts/
+reports/
+render_*/
+*_contact_*.png
+
+# Generated diagrams and helper scripts used only while preparing the report
+*.png
+*.svg
+fix_all_flowcharts.py
+generate_kmeans_flowchart.py

@@ -1,0 +1,10 @@
+services:
+  kmeans-lr6:
+    build: .
+    container_name: lr6-kmeans-local
+    volumes:
+      - ./charts:/app/charts
+      - ./reports:/app/reports
+    environment:
+      MPLCONFIGDIR: /tmp/matplotlib
+      XDG_CACHE_HOME: /tmp/.cache
